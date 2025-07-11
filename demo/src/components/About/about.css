@@ -1,0 +1,41 @@
+.team-card {
+      background-color: #fffacc;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+      transition: transform 0.2s;
+    }
+    .team-card:hover {
+      transform: translateY(-4px);
+    }
+    .team-card img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+    }
+     .bg-cover {
+      background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                  url('https://static.wixstatic.com/media/c837a6_c333bdc72fb24b2aac15fd8e1a3207cc~mv2.jpg/v1/fill/w_1891,h_910,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c837a6_c333bdc72fb24b2aac15fd8e1a3207cc~mv2.jpg') center/cover no-repeat;
+      height: 100vh;
+    }
+
+    .form-card {
+      background-color: #fefef2;
+      border-radius: 12px;
+      padding: 2rem;
+      max-width: 600px;
+      width: 100%;
+      box-shadow: 0 0 30px rgba(0,0,0,0.1);
+    }
+
+    .btn-dark {
+      background-color: #002d2d;
+      border: none;
+      padding: 0.6rem 2rem;
+      border-radius: 30px;
+    }
+
+    .form-control, .form-select {
+      border-radius: 10px;
+    }
+

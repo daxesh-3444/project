@@ -1,0 +1,160 @@
+
+.home-container {
+  background-color: rgb(255,253,242);
+}
+
+.hero {
+
+  background: url('https://static.wixstatic.com/media/c837a6_8bdf6d31716e47f28f553df74033ed63~mv2.jpg/v1/fill/w_1800,h_1178,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/c837a6_8bdf6d31716e47f28f553df74033ed63~mv2.jpg');
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  color: white;
+  padding-left: 100px;
+}
+
+.hero-text {
+  max-width: 600px;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.hero-book-btn {
+  background-color: white;
+  color: black;
+  padding: 15px 30px;
+  border-radius: 30px;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.quote-container {
+  position: relative;
+  top: -150px;
+  background: #fffacd;
+  padding: 3rem;
+  border-radius: 20px;
+  max-width: 900px;
+  margin: 2rem auto;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.quote-form h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: #123123;
+}
+
+.quote-form p {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 1.2rem;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+input, select {
+  padding: 0.8rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+.phone-field {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.phone-field select {
+  width: 30%;
+}
+
+.phone-field input {
+  width: 70%;
+}
+
+.book {
+  display: block;
+  margin: 2rem auto 0;
+  padding: 0.8rem 2rem;
+  font-size: 1.1rem;
+  background-color: #002c2c;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+/* .book:hover {
+  background-color: #004d4d;
+} */
+
+.container5{
+  text-align: center;
+  background-color:#004d4d;
+  width: 100%;
+  height: 800px;
+  /* padding: 20px; */
+  color: white;
+} .image-container {
+  overflow: hidden;     
+  border-radius: 10px;
+}
+
+.img-hover-zoom {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.5s ease;
+}
+
+.image-container:hover .img-hover-zoom {
+  transform: scale(1.1);    /* Zoom in effect */
+}
+.container8{
+  margin-top: 100px;
+  text-align: center;
+  background-color:#fbe605;
+  /* width: 1380px; */
+  margin-left: 70px;
+  padding: 20px;
+  height: 170px;
+  color: rgb(5, 0, 0);
+}
+.ul2{
+  list-style: none;
+  font-size: 25px;
+  color: rgb(5, 0, 0);
+  display: flex;
+  justify-content: space-evenly;
+  gap: 80px;
+  padding: 0
+}
+
+.colorlast{
+  background-color: #fff9af;
+}
+
+
+
+
+
+
+
+
+
+

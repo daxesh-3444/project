@@ -1,0 +1,18 @@
+   body {
+      background-color: #fcfaef;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .demo-box {
+      text-align: center;
+    }
+    .btn-custom {
+      background-color: #052b27;
+      color: white;
+      border: none;
+      padding: 10px 30px;
+    }
+
+
