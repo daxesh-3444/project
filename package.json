@@ -1,9 +1,0 @@
-{
-  "devDependencies": {
-    "tailwindcss": "^3.4.17"
-  },
-  "dependencies": {
-    "react-scripts": "^5.0.1",
-    "vite": "^7.0.3"
-  }
-}
